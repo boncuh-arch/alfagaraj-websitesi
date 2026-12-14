@@ -18,7 +18,10 @@ export const metadata: Metadata = {
   keywords:
     'gebze elektrikli scooter tamiri, onvo yetkili servis gebze, segway servis gebze, segway tamiri kocaeli, onvo yedek parça, segway yedek parça, ikinci el elektrikli scooter gebze, scooter batarya tamiri gebze',
   verification: {
-    google: 'Qqxue1O21lq5cLP1zjNuTYvM-qmHE-t66P9Bq0bgkvQ',
+    google: [
+      'Qqxue1O21lq5cLP1zjNuTYvM-qmHE-t66P9Bq0bgkvQ',
+      'OdaBLbhp0s1I4bjfARjfaG8C4KeS9qJGXRaIt3naGB8',
+    ],
   },
   openGraph: {
     title: 'Alfa Garaj | Gebze Segway & ONVO Elektrikli Scooter Servis ve Mağaza',
