@@ -1,6 +1,7 @@
 import React from 'react';
 import CustomerSite from '@/components/CustomerSite';
 import { getCatalog } from '@/lib/catalogStore';
+import { SITE_URL } from '@/lib/siteConfig';
 
 export const dynamic = 'force-dynamic';
 
@@ -9,11 +10,13 @@ export default async function HomePage() {
 
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'AutoRepair',
+    '@type': ['LocalBusiness', 'Store'],
     name: 'Alfa Garaj',
-    image: 'https://alfagaraj-websitesi.vercel.app/logo.png',
-    '@id': 'https://alfagaraj-websitesi.vercel.app',
-    url: 'https://alfagaraj-websitesi.vercel.app',
+    description:
+      "Gebze'de Segway ve ONVO elektrikli scooter teknik servisi, batarya/BMS onarımı, orijinal yedek parça satışı ve sıfır/garantili 2. el scooter mağazası.",
+    image: `${SITE_URL}/logo.png`,
+    '@id': SITE_URL,
+    url: SITE_URL,
     telephone: ['+905321352815', '+905347425268'],
     address: {
       '@type': 'PostalAddress',

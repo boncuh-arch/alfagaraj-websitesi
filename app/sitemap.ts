@@ -1,7 +1,8 @@
 import { MetadataRoute } from 'next';
+import { SITE_URL } from '@/lib/siteConfig';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = 'https://alfagaraj-websitesi.vercel.app';
+  const base = SITE_URL;
   const now = new Date();
   return [
     {
