@@ -442,6 +442,10 @@ export default function CustomerSite({
     setTrackError(null);
     setTrackSearched(true);
     try {
+      const w = window as Window & { gtag?: (...args: unknown[]) => void };
+      if (typeof w.gtag === 'function') {
+        w.gtag('event', 'service_ticket_lookup');
+      }
       const res = await fetch('/api/servis-sorgula', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

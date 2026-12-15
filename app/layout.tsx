@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
+import AnalyticsTracker from '@/components/AnalyticsTracker';
 import {
   GA4_MEASUREMENT_ID,
   GOOGLE_ADS_ID,
@@ -72,6 +73,7 @@ export default function RootLayout({
               ${googleTagConfigLines}
               `}
             </Script>
+            <AnalyticsTracker />
           </>
         ) : null}
         {/* Vercel Web Analytics (Panelden Enable Analytics açıldığında otomatik izler) */}
