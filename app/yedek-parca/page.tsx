@@ -5,9 +5,9 @@ import { getCatalog } from '@/lib/catalogStore';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Segway & ONVO Orijinal Yedek Parça Mağazası | Alfa Garaj Gebze',
+  title: 'Elektrikli Scooter Yedek Parça & Aksesuar Mağazası | Alfa Garaj Gebze',
   description:
-    'Segway Ninebot ve ONVO elektrikli scooter tubeless lastik, sürücü anakart, BMS batarya ve hidrolik fren yedek parçaları.',
+    'Segway Ninebot ve ONVO uyumlu elektrikli scooter tubeless lastik, sürücü kontrol ünitesi, batarya bileşenleri ve hidrolik fren yedek parçaları.',
 };
 
 export default async function SparePartsPage() {

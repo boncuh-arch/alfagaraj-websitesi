@@ -542,9 +542,9 @@ export default function CustomerSite({
 
   const BrandBadges = (
     <div className="inline-flex items-center gap-5 px-4 py-2 rounded-2xl bg-white border border-slate-200/90 shadow-xs">
-      <img src="/logos/segway.png" alt="Segway Servis" className="h-8 w-auto object-contain" />
+      <img src="/logos/segway.png" alt="Segway Uyumlu Modeller" className="h-8 w-auto object-contain" />
       <span className="h-6 w-px bg-slate-200" />
-      <img src="/logos/onvo.png" alt="ONVO Scooter Servis" className="h-7 w-auto object-contain" />
+      <img src="/logos/onvo.png" alt="ONVO Uyumlu Modeller" className="h-7 w-auto object-contain" />
     </div>
   );
 
@@ -987,7 +987,7 @@ export default function CustomerSite({
         <div className={`${t.topStripBg} px-4 sm:px-8 py-2 text-xs`}>
           <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
             <span>
-              Alfa Garaj — Gebze Segway & ONVO Elektrikli Scooter Servis, Yedek Parça ve Satış Merkezi
+              Alfa Garaj — Gebze Elektrikli Scooter Mağazası, Yedek Parça ve Fiziksel Bakım Atölyesi
             </span>
             <div className="flex items-center gap-4 tabular">
               <span className="hidden sm:inline">{settings.workingHours}</span>
@@ -1099,14 +1099,14 @@ export default function CustomerSite({
                       t.heroIsDark ? 'text-white' : t.title
                     }`}
                   >
-                    Segway & ONVO 2. El / Sıfır Scooter Mağazası, Yedek Parça ve Teknik Servis
+                    Gebze 2. El & Sıfır Elektrikli Scooter Mağazası, Yedek Parça ve Bakım Atölyesi
                   </h1>
                   <p
                     className={`text-sm leading-relaxed ${
                       t.heroIsDark ? 'text-slate-200' : t.body
                     }`}
                   >
-                    Ekspertiz garantili ikinci el ve sıfır elektrikli scooter ilanlarımızı ve orijinal yedek parçalarımızı hemen aşağıdan inceleyebilir veya servisteki cihazınızın durumunu sorgulayabilirsiniz.
+                    Ekspertiz garantili ikinci el ve sıfır elektrikli scooter modellerimizi ve uyumlu yedek parçalarımızı hemen aşağıdan inceleyebilir veya atölyemizdeki aracınızın durumunu sorgulayabilirsiniz.
                   </p>
                 </div>
 
@@ -1155,15 +1155,15 @@ export default function CustomerSite({
             {/* 4. UZMANLIK ALANLARIMIZ */}
             <section className="grid md:grid-cols-3 gap-6">
               <div className={`rounded-2xl border p-6 ${t.surfaceBg} space-y-2`}>
-                <h3 className={`font-bold text-base ${t.title}`}>Batarya & BMS Laboratuvarı</h3>
+                <h3 className={`font-bold text-base ${t.title}`}>Batarya & Hücre Yenileme Atölyesi</h3>
                 <p className={`text-sm ${t.body} leading-relaxed`}>
-                  Lityum hücre değişimi, nokta kaynak (puntalama), kapasite ölçümü, BMS kart onarımı ve güvenli sıvı teması izolasyonu.
+                  Lityum batarya hücre yenileme, nokta kaynak (puntalama), kapasite ölçümü ve fiziksel batarya muhafaza yalıtımı.
                 </p>
               </div>
               <div className={`rounded-2xl border p-6 ${t.surfaceBg} space-y-2`}>
-                <h3 className={`font-bold text-base ${t.title}`}>Motor & Sürücü Anakart Onarımı</h3>
+                <h3 className={`font-bold text-base ${t.title}`}>Motor & Sürücü Parça Montajı</h3>
                 <p className={`text-sm ${t.body} leading-relaxed`}>
-                  Segway ve ONVO hub motor rulman/kablo onarımı, hall sensör değişimi, orijinal sürücü (controller) değişimi ve yazılım kalibrasyonu.
+                  Elektrikli scooter tekerlek motor rulman bakımı, sensör ve uyumlu sürücü kontrol ünitesi (controller) yedek parça montajı.
                 </p>
               </div>
               <div className={`rounded-2xl border p-6 ${t.surfaceBg} space-y-2`}>
@@ -1206,7 +1206,7 @@ export default function CustomerSite({
               className={`h-9 w-auto object-contain ${t.logoDarkBg ? 'logo-white' : ''}`}
             />
             <p className={`text-sm ${t.body} leading-relaxed`}>
-              Gebze, Darıca, Çayırova, Dilovası ve Tuzla bölgesinde Segway ve ONVO elektrikli scooter tamiri, batarya/BMS yenileme, yedek parça ve garantili satış merkezi.
+              Gebze, Darıca, Çayırova, Dilovası ve Tuzla bölgesinde sıfır ve garantili ikinci el elektrikli scooter mağazası, uyumlu yedek parça satışı ve fiziksel mekanik bakım atölyesi.
             </p>
             <div className="flex items-center gap-4 pt-1">
               <img
@@ -1258,6 +1258,14 @@ export default function CustomerSite({
               <span>WhatsApp&apos;tan Yazın</span>
             </button>
           </div>
+        </div>
+        <div className={`max-w-6xl mx-auto mt-8 pt-6 border-t ${t.divider} text-xs ${t.muted} leading-relaxed space-y-1`}>
+          <p className="font-semibold">
+            Alfa Garaj — Alfa Grup Motorlu Araçlar Sanayi ve Ticaret Limited Şirketi (Gebze / Kocaeli)
+          </p>
+          <p>
+            Fiziksel mağazamızda elektrikli scooter araç satışı, yedek parça tedariki ve yüz yüze atölye montaj/bakım hizmeti sunulmaktadır; uzaktan veya telefonla tüketici yazılım/teknik destek hizmeti verilmemektedir. Sitede yer alan üçüncü taraf marka adları ve logolar ilgili hak sahiplerine ait olup yalnızca satılan araçların ve uyumlu yedek parçaların model bilgisini göstermek amacıyla kullanılmıştır.
+          </p>
         </div>
       </footer>
 
@@ -1380,14 +1388,14 @@ export default function CustomerSite({
               </p>
               <a
                 href={buildWaUrl(
-                  'Merhaba Alfa Garaj, Segway / ONVO cihazım için teknik servis bilgisi almak istiyorum.'
+                  'Merhaba Alfa Garaj, elektrikli scooter bakım ve parça montajı için atölye randevu bilgisi almak istiyorum.'
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setWaModalOpen(false)}
                 className="block w-full text-left px-4 py-3 rounded-xl border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50/40 text-sm font-medium text-slate-800 transition-colors"
               >
-                Teknik Servis & Arıza Danışma
+                Atölye Bakım & Parça Montaj Randevusu
               </a>
               <a
                 href={buildWaUrl(

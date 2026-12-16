@@ -13,7 +13,7 @@ export default async function HomePage() {
     '@type': ['LocalBusiness', 'Store'],
     name: 'Alfa Garaj',
     description:
-      "Gebze'de Segway ve ONVO elektrikli scooter teknik servisi, batarya/BMS onarımı, orijinal yedek parça satışı ve sıfır/garantili 2. el scooter mağazası.",
+      "Gebze'de sıfır ve garantili 2. el elektrikli scooter mağazası, Segway ve ONVO uyumlu yedek parça satışı, lastik montajı ve fiziksel bakım atölyesi.",
     image: `${SITE_URL}/logo.png`,
     '@id': SITE_URL,
     url: SITE_URL,
