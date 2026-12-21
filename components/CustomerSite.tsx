@@ -1106,7 +1106,7 @@ export default function CustomerSite({
                       t.heroIsDark ? 'text-slate-200' : t.body
                     }`}
                   >
-                    Ekspertiz garantili ikinci el ve sıfır elektrikli scooter modellerimizi ve uyumlu yedek parçalarımızı hemen aşağıdan inceleyebilir veya atölyemizdeki aracınızın durumunu sorgulayabilirsiniz.
+                    Ekspertiz garantili ikinci el ve sıfır elektrikli scooter modellerimizi ve uyumlu yedek parçalarımızı inceleyebilir, Torc elektrikli bisiklet bakım ve yedek parça atölyemizden destek alabilir veya atölyemizdeki aracınızın durumunu sorgulayabilirsiniz.
                   </p>
                 </div>
 
@@ -1153,7 +1153,7 @@ export default function CustomerSite({
             {ServiceTrackingSection}
 
             {/* 4. UZMANLIK ALANLARIMIZ */}
-            <section className="grid md:grid-cols-3 gap-6">
+            <section className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className={`rounded-2xl border p-6 ${t.surfaceBg} space-y-2`}>
                 <h3 className={`font-bold text-base ${t.title}`}>Batarya & Hücre Yenileme Atölyesi</h3>
                 <p className={`text-sm ${t.body} leading-relaxed`}>
@@ -1170,6 +1170,12 @@ export default function CustomerSite({
                 <h3 className={`font-bold text-base ${t.title}`}>Lastik, Fren & Periyodik Bakım</h3>
                 <p className={`text-sm ${t.body} leading-relaxed`}>
                   Jel destekli patlamaz tubeless lastik montajı, hidrolik/mekanik disk fren ayarı, gidon boşluğu giderme ve süspansiyon bakımı.
+                </p>
+              </div>
+              <div className={`rounded-2xl border p-6 ${t.surfaceBg} space-y-2`}>
+                <h3 className={`font-bold text-base ${t.title}`}>Torc Elektrikli Bisiklet Servisi</h3>
+                <p className={`text-sm ${t.body} leading-relaxed`}>
+                  Gebze mağaza ve atölyemizde Torc elektrikli bisiklet periyodik bakım, fren/mekanik ayarı, batarya yenileme ve uyumlu yedek parça montajı.
                 </p>
               </div>
             </section>
@@ -1206,7 +1212,7 @@ export default function CustomerSite({
               className={`h-9 w-auto object-contain ${t.logoDarkBg ? 'logo-white' : ''}`}
             />
             <p className={`text-sm ${t.body} leading-relaxed`}>
-              Gebze, Darıca, Çayırova, Dilovası ve Tuzla bölgesinde sıfır ve garantili ikinci el elektrikli scooter mağazası, uyumlu yedek parça satışı ve fiziksel mekanik bakım atölyesi.
+              Gebze, Darıca, Çayırova, Dilovası ve Tuzla bölgesinde sıfır ve garantili ikinci el elektrikli scooter mağazası, uyumlu yedek parça satışı, Torc elektrikli bisiklet ve fiziksel mekanik bakım atölyesi.
             </p>
             <div className="flex items-center gap-4 pt-1">
               <img
@@ -1264,7 +1270,7 @@ export default function CustomerSite({
             Alfa Garaj — Alfa Grup Motorlu Araçlar Sanayi ve Ticaret Limited Şirketi (Gebze / Kocaeli)
           </p>
           <p>
-            Fiziksel mağazamızda elektrikli scooter araç satışı, yedek parça tedariki ve yüz yüze atölye montaj/bakım hizmeti sunulmaktadır; uzaktan veya telefonla tüketici yazılım/teknik destek hizmeti verilmemektedir. Sitede yer alan üçüncü taraf marka adları ve logolar ilgili hak sahiplerine ait olup yalnızca satılan araçların ve uyumlu yedek parçaların model bilgisini göstermek amacıyla kullanılmıştır.
+            Fiziksel mağazamızda elektrikli scooter araç satışı, Torc elektrikli bisiklet bakım ve parça temini, yedek parça tedariki ve yüz yüze atölye montaj/bakım hizmeti sunulmaktadır; uzaktan veya telefonla tüketici yazılım/teknik destek hizmeti verilmemektedir. Sitede yer alan üçüncü taraf marka adları ve logolar ilgili hak sahiplerine ait olup yalnızca satılan araçların ve uyumlu yedek parçaların model bilgisini göstermek amacıyla kullanılmıştır.
           </p>
         </div>
       </footer>

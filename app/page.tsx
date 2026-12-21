@@ -13,7 +13,7 @@ export default async function HomePage() {
     '@type': ['LocalBusiness', 'Store'],
     name: 'Alfa Garaj',
     description:
-      "Gebze'de sıfır ve garantili 2. el elektrikli scooter mağazası, Segway ve ONVO uyumlu yedek parça satışı, lastik montajı ve fiziksel bakım atölyesi.",
+      "Gebze'de sıfır ve garantili 2. el elektrikli scooter mağazası, Segway ve ONVO uyumlu yedek parça satışı, Torc elektrikli bisiklet bakım ve yedek parça atölyesi, lastik montajı.",
     image: `${SITE_URL}/logo.png`,
     '@id': SITE_URL,
     url: SITE_URL,
@@ -33,12 +33,12 @@ export default async function HomePage() {
     },
     hasMap: 'https://maps.google.com/?q=40.8021,29.4307',
     areaServed: ['Gebze', 'Darıca', 'Çayırova', 'Dilovası', 'Tuzla', 'Kocaeli'],
-    brand: ['Segway', 'ONVO'],
+    brand: ['Segway', 'ONVO', 'Torc'],
     openingHoursSpecification: {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
       opens: '09:00',
-      closes: '19:00',
+      closes: '20:00',
     },
     priceRange: '$$',
   };

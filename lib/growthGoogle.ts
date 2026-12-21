@@ -347,8 +347,8 @@ export async function fetchLiveGrowthMetrics(days = 28): Promise<LiveGrowthMetri
     campaignName: 'Alfa Garaj Gebze - Servis, Parça & Scooter (Arama)',
     status: 'ENABLED',
     dailyBudgetTry: 250,
-    adGroupsCount: 3,
-    negativeKeywordsCount: 22,
+    adGroupsCount: 4,
+    negativeKeywordsCount: 23,
     policyIssues: 0,
     gbpApiQuota: '300 QPM Onaylı',
   };

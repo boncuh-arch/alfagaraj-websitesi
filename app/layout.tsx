@@ -15,9 +15,9 @@ export const metadata: Metadata = {
   },
   title: 'Alfa Garaj | Gebze Elektrikli Scooter Mağazası, Yedek Parça ve Bakım Atölyesi',
   description:
-    "Gebze'de garantili 2. el ve sıfır elektrikli scooter mağazası, Segway & ONVO uyumlu yedek parça satışı, tubeless lastik ve fiziksel atölye bakım merkezi.",
+    "Gebze'de garantili 2. el ve sıfır elektrikli scooter mağazası, Segway & ONVO uyumlu yedek parça satışı, Torc elektrikli bisiklet bakım atölyesi ve tubeless lastik montaj merkezi.",
   keywords:
-    'gebze elektrikli scooter mağazası, ikinci el elektrikli scooter gebze, elektrikli scooter yedek parça gebze, segway yedek parça kocaeli, onvo yedek parça gebze, scooter lastik değişimi gebze, elektrikli scooter bakım kocaeli',
+    'gebze elektrikli scooter mağazası, ikinci el elektrikli scooter gebze, elektrikli scooter yedek parça gebze, segway yedek parça kocaeli, onvo yedek parça gebze, scooter lastik değişimi gebze, elektrikli scooter bakım kocaeli, torc elektrikli bisiklet servisi, torc servis gebze, elektrikli bisiklet bakım kocaeli',
   verification: {
     google: [
       'Qqxue1O21lq5cLP1zjNuTYvM-qmHE-t66P9Bq0bgkvQ',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Alfa Garaj | Gebze Elektrikli Scooter Mağazası ve Yedek Parça Merkezi',
     description:
-      "Gebze'de sıfır ve garantili ikinci el elektrikli scooter mağazası, yedek parça satışı ve fiziksel bakım atölyesi.",
+      "Gebze'de sıfır ve garantili ikinci el elektrikli scooter mağazası, yedek parça satışı ve Torc elektrikli bisiklet fiziksel bakım atölyesi.",
     url: SITE_URL,
     siteName: 'Alfa Garaj',
     images: [
