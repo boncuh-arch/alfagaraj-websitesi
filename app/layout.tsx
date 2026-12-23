@@ -14,6 +14,21 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   title: 'Alfa Garaj | Gebze Elektrikli Scooter Mağazası, Yedek Parça ve Bakım Atölyesi',
+  manifest: '/manifest.webmanifest',
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: 'black-translucent',
+    title: 'Alfa Garaj',
+  },
+  icons: {
+    icon: [
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+    ],
+    apple: [
+      { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
+    ],
+  },
   description:
     "Gebze'de garantili 2. el ve sıfır elektrikli scooter mağazası, Segway & ONVO uyumlu yedek parça satışı, Torc elektrikli bisiklet bakım atölyesi ve tubeless lastik montaj merkezi.",
   keywords:
